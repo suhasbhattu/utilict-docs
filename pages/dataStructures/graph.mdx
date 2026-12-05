@@ -1,0 +1,34 @@
+# Graph
+
+Graph data structure is a non-linear collection of nodes (vertices) connected by edges that represents relationships or networks between objects. `utilict` provides all necessary methods to perform operations on the graph.
+
+**Initialization**
+
+```js copy
+const graph = new Graph();
+```
+
+**Methods**
+
+| Method                                  | Description                                                                                                                                                                                                                      | Returns                                                          |
+| --------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| `addVertex(value)`                      | Add the vertex with the given value in the graph.                                                                                                                                                                                | void.                                                            |
+| `addEdge(startValue, endValue, weight)` | Adds an edge between two vertices in the graph. If the vertices do not exist, they will not be added.                                                                                                                            | void                                                             |
+| `getVertices()`                         | Returns the list of vertices of the graph.                                                                                                                                                                                       | List of all vertices in the graph.                               |
+| `getEdges()`                            | Returns the list of edges of the graph.                                                                                                                                                                                          | List of all edges in the graph.                                  |
+| `removeVertex(value)`                   | Remove the vertex and its associated edges from the graph                                                                                                                                                                        | void                                                             |
+| `removeEdge(startValue, endValue)`      | Remove the edge between start and end value.                                                                                                                                                                                     | void                                                             |
+| `breadthFirstSearch(startValue)`        | Performs a breadth-first search (BFS) starting from the specified vertex value and returns an array of visited vertex values in the order they were visited.                                                                     | The list of visited vertex values in Breadth First Search order. |
+| `depthFirstSearch(startValue)`          | Performs a depth-first search (DFS) starting from the specified vertex value and returns an array of visited vertex values in the order they were visited.                                                                       | The list of visited vertex values in Depth First Search order.   |
+
+**Usage**
+
+```js copy
+const graph = new Graph(); // Construts a new graph
+graph.addVertex(1); // Add a vertex with value 1
+graph.addVertex(2); // Add a vertex with value 2
+graph.addVertex(3); // Add a vertex with value 3
+graph.addEdge(1, 2, 5); // Add edge between vertex 1 and 2 with weight 5.
+graph.addEdge(1, 3, 10); // Add edge between vertex 1 and 3 with weight 10.
+graph.addEdge(2, 3, 15); // Add edge between vertex 2 and 3 with weight 15.
+```
