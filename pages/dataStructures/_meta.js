@@ -4,5 +4,6 @@ export default {
   linkedList: "Linked List",
   binaryTree: "Binary Tree",
   binarySearchTree: "Binary Search Tree",
+  graph: "Graph",
   complexNumber: "Complex Number"
 };
